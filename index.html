@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- flutter build web --base-href ile değiştirilir (alt klasörde yayınlanırsa /klasor/) -->
+  <base href="/evde-saglik/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evde sağlık ziyaret takibi">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#00796B">
+
+  <!-- iPhone: Safari > Paylaş > Ana Ekrana Ekle ile uygulama gibi tam ekran açılır -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Evde Sağlık">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Evde Sağlık</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    body { margin: 0; background: #fff; font-family: -apple-system, system-ui, sans-serif; }
+    #yukleniyor { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+      color: #00796B; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <div id="yukleniyor">Evde Sağlık açılıyor…</div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var y = document.getElementById('yukleniyor');
+      if (y) y.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

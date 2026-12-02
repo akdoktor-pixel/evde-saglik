@@ -4,7 +4,7 @@
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",
-    "theme_color": "#00796B",
+    "theme_color": "#C8102E",
     "description": "Evde sağlık ziyaret takibi",
     "lang": "tr",
     "orientation": "portrait-primary",

@@ -1,39 +1,20 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <!-- flutter build web --base-href ile değiştirilir (alt klasörde yayınlanırsa /klasor/) -->
-  <base href="/evde-saglik/">
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Evde sağlık ziyaret takibi">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#C8102E">
-
-  <!-- iPhone: Safari > Paylaş > Ana Ekrana Ekle ile uygulama gibi tam ekran açılır -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="apple-mobile-web-app-title" content="Evde Sağlık">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Evde Sağlık</title>
-  <link rel="manifest" href="manifest.json">
-  <style>
-    body { margin: 0; background: #fff; font-family: -apple-system, system-ui, sans-serif; }
-    #yukleniyor { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
-      color: #C8102E; font-size: 18px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evde Sağlık taşındı</title>
+<meta http-equiv="refresh" content="0; url=https://tokatevdesaglik.github.io/">
+<link rel="canonical" href="https://tokatevdesaglik.github.io/">
+<style>body{font-family:"Source Sans Pro",system-ui,sans-serif;color:#53565A;text-align:center;padding:48px 16px}a{color:#D50032;font-weight:600}</style>
 </head>
 <body>
-  <div id="yukleniyor">Evde Sağlık açılıyor…</div>
-  <script>
-    window.addEventListener('flutter-first-frame', function () {
-      var y = document.getElementById('yukleniyor');
-      if (y) y.remove();
-    });
-  </script>
-  <script src="flutter_bootstrap.js" async></script>
+<p>Evde Sağlık uygulaması yeni adresine taşındı.</p>
+<p><a href="https://tokatevdesaglik.github.io/">tokatevdesaglik.github.io</a></p>
+<p>Ana ekrana eklediyseniz eskisini silip yeni adresi ekleyin.</p>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(function (r) { r.forEach(function (x) { x.unregister(); }); });
+location.replace('https://tokatevdesaglik.github.io/');
+</script>
 </body>
 </html>
